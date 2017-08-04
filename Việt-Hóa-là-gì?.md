@@ -1,0 +1,1 @@
+Có rất nhiều plugin hay và hầu hết đều là do người nước ngoài làm. Phần lớn đều không có tiếng Việt vậy nên rất khó khăn để bạn sử dụng nếu bạn không quen hoặc không hiểu ngôn ngữ đó hay chỉ muốn những người chơi của mình dễ hiểu hơn. Đây là nơi mình giúp bạn làm điều đó! Những plugin mà mình việt hóa đều khá phổ biến hoặc bạn có thể yêu cầu mình qua e-mail kèm link tải.
